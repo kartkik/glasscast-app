@@ -1,0 +1,13 @@
+//
+//  Config.xcconfig
+//  Glasscast
+//
+//  Created by LoreMine on 20/01/26.
+//
+
+// Configuration settings file format documentation can be found at:
+// https://help.apple.com/xcode/#/dev745c5c974
+
+WEATHER_API_KEY = e80e0714b561b2d6fa1abfcee3bf20d7
+SUPABASE_URL = kjhzflqzvqhceucdkzki.supabase.co
+SUPABASE_ANON_KEY = sb_publishable_ikAz5tyts-cMvFWB5EO8JA_jzFAfrIa
